@@ -1,0 +1,21 @@
+{
+  "apiVersion": "edgepower.io/v1",
+  "kind": "EdgePowerTask",
+  "metadata": {
+    "name": "sample-csv-profile"
+  },
+  "task": {
+    "type": "csv_profile",
+    "params": {
+      "path": "data/sample.csv",
+      "has_header": true
+    },
+    "resources": {
+      "cpu_ms": 150,
+      "wall_ms": 200,
+      "memory_mb": 64,
+      "input_bytes": 96,
+      "output_bytes": 1024
+    }
+  }
+}

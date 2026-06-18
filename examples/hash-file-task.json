@@ -1,0 +1,21 @@
+{
+  "apiVersion": "edgepower.io/v1",
+  "kind": "EdgePowerTask",
+  "metadata": {
+    "name": "sample-hash"
+  },
+  "task": {
+    "type": "hash_file",
+    "params": {
+      "path": "data/sample.txt",
+      "algorithm": "sha256"
+    },
+    "resources": {
+      "cpu_ms": 150,
+      "wall_ms": 200,
+      "memory_mb": 64,
+      "input_bytes": 128,
+      "output_bytes": 512
+    }
+  }
+}

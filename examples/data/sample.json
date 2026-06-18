@@ -1,0 +1,5 @@
+[
+  { "id": 1, "region": "north", "watts": 125, "internal_note": "demo" },
+  { "id": 2, "region": "south", "watts": 98, "internal_note": "demo" }
+]
+

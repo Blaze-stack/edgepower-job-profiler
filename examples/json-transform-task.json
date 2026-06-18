@@ -1,0 +1,29 @@
+{
+  "apiVersion": "edgepower.io/v1",
+  "kind": "EdgePowerTask",
+  "metadata": {
+    "name": "sample-json-transform-estimate"
+  },
+  "task": {
+    "type": "json_transform_estimate",
+    "params": {
+      "path": "data/sample.json",
+      "operations": [
+        {
+          "type": "select_keys",
+          "keys": ["id", "region", "watts"]
+        },
+        {
+          "type": "compact"
+        }
+      ]
+    },
+    "resources": {
+      "cpu_ms": 150,
+      "wall_ms": 200,
+      "memory_mb": 64,
+      "input_bytes": 256,
+      "output_bytes": 1024
+    }
+  }
+}

@@ -1,0 +1,3 @@
+EdgePower safe sample input.
+This file is intentionally tiny and contains no secrets.
+
